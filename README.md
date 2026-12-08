@@ -1,28 +1,27 @@
 # Hi, I'm Jack Sleath
 
-Senior full stack developer at COOK Trading. Half my favourite work is duct-tape fixes (little tools that quietly delete an annoying problem); the other half is proper engineering and architecture built to last. The interesting bit is knowing which one a given problem is actually asking for.
+Things I've built and published.
 
-## How I work
+## [Urine My Territory](https://play.urinemyterritory.app)
 
-My favourite duct-tape job took a 14-step token-fetching ritual and turned it into a single button. Not polished, not elegant, but the whole point was that nobody ever had to do those 14 steps again.
+A location game: press the button wherever you are to claim the map squares around you. Newer claims take over older ones, so you defend your patch, use buffs, follow friends and climb the scoreboard. A .NET API on MongoDB with an Expo app, running on whole-planet OpenStreetMap tiles I host myself.
 
-The proper-engineering side moves at a different pace: services that have to be designed to last, integrate cleanly, and survive the next five things that get bolted on. Enjoying getting to spend more time on the architecture side of that lately.
+## [Traindle](https://traindle.jack-sleath.dev)
 
-## What I've been into lately
+A daily guessing game for UK railway stations. Guess the mystery station by name or CRS code and get colour-coded clues on its operators, region, footfall, platforms and station type. A new station every day.
 
-Spent a lot of time recently going deep on AI agentic engineering: building Skills, agentic workflows, MCP integrations, and CLI tooling. There's a real shift happening in how developers can multiply their own output, and the kind of person who used to script their way out of repetitive work now has a much bigger toolbox to play with.
+## [Small Indy Crossword](https://small-indy.jack-sleath.dev)
 
-## Outside the day job
+A shareable 5x5 mini crossword for small groups. Generate a puzzle, share a link via a short code, and race your friends to solve it, with a timer, check and reveal.
 
-- Spent six months of 2025 teaching kids aged 5 to 17 to code on Saturdays. Watching a kid realise they can actually build the thing they imagined is one of the better feelings I've found in this line of work.
-- Designed, built and shipped a publicly available augmented reality geolocation game.
-- Won the Hastings Game Jam 2016 (build a game in 48 hours).
-- Keep a long-running notes file of ideas (videos, costumes, games, mods, builds) going back to before university. Most never become anything. Some do.
+## [Crochet Planner](https://crochet.jack-sleath.dev)
 
-## Tech stack
+Plan a crochet project from an image. Upload a picture, turn it into a numbered grid, count your stitches, manage your colour palette, and download a high-res version of the final design.
 
-Mostly C#, TypeScript, React, and Azure. Comfortable across the rest of a modern web stack and the SQL, CI/CD, and microservices that hold it all together.
+## [jack-sleath.dev](https://jack-sleath.dev)
+
+My portfolio, with the rest of my smaller tools and experiments.
 
 ## Get in touch
 
-[LinkedIn](https://www.linkedin.com/in/jack-sleath) · [GitHub](https://github.com/jack-sleath) · [jackwilliamsleath@gmail.com](mailto:jackwilliamsleath@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/jack-sleath) · [GitHub](https://github.com/jack-sleath) · [me@jack-sleath.dev](mailto:me@jack-sleath.dev)
