@@ -1,6 +1,6 @@
 # Hi, I'm Jack Sleath
 
-Things I've built and published, all self-hosted on my own home server.
+Things I've built and published.
 
 ## [Urine My Territory](https://play.urinemyterritory.app)
 
