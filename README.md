@@ -24,4 +24,4 @@ My portfolio, with the rest of my smaller tools and experiments.
 
 ## Get in touch
 
-[LinkedIn](https://www.linkedin.com/in/jack-sleath) · [GitHub](https://github.com/jack-sleath) · [jackwilliamsleath@gmail.com](mailto:jackwilliamsleath@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/jack-sleath) · [GitHub](https://github.com/jack-sleath) · [me@jack-sleath.dev](mailto:me@jack-sleath.dev)
